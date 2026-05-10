@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: rgba(123, 220, 245, 0.432);
+}
+
+header {
+    background-color: rgb(7, 119, 134);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+#i{
+    height: 300px;
+    width: 300px;
+    border-radius: 150px;
+}
+#p{
+    height: 300px;
+    width: 300px;
+    border-radius: 150px;
+
+}
+
+.products{
+    padding: 20px;
+}
+.card{
+     border: 1px solid #ccc;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+footer{
+   background-color: rgb(7, 119, 134);
+    color: rgb(247, 240, 240);
+    padding: 10px; 
+    margin-left: 700px;
+    font-size: larger;
+    border-radius: 20px;
+
+}
+.form{
+    position: absolute;
+    z-index: 2;
+    margin-left:500px ;
+    margin-top: -320px;
+
+}
